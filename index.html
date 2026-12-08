@@ -555,6 +555,7 @@
         <li><a href="#services">サービス</a></li>
         <li><a href="#works">つくったもの</a></li>
         <li><a href="#profile">プロフィール</a></li>
+        <li><a href="hojin.html">法人のかたへ</a></li>
         <li><a href="#faq">よくある質問</a></li>
         <li><a href="#links">発信</a></li>
       </ul>
@@ -708,6 +709,15 @@
             <p class="pay-note">🔒 お支払いはStripe（カード）。お支払いのあと、2日以内に日程のご連絡をします。</p>
           </div>
         </div>
+
+        <h3 class="sub-head" id="hojin">法人のお客さまへ</h3>
+        <div class="card">
+          <p>会社のホームページ制作と、社内へのAI導入のお手伝いをしています。ホームページは<b>150,000円（税別）から</b>、AIの社内研修は<b>2時間 80,000円（税別）</b>、月ごとの伴走もあります。まずは30分の無料相談から。</p>
+          <div class="pay-row" style="margin-top:14px">
+            <a class="btn btn-primary btn-sm" href="hojin.html">法人向けの料金表を見る</a>
+            <a class="pay-ask" href="#contact" data-svc="法人向け（HP制作・AI導入支援）">先に相談する</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -841,6 +851,7 @@
               <option>HPセキュリティチェック</option>
               <option>WordPress引っ越し診断</option>
               <option>学校・会社の研修</option>
+              <option>法人向け（HP制作・AI導入支援）</option>
               <option>まだ決まっていない・その他</option>
             </select>
             <label for="ap-name">お名前（ニックネームでもOK）</label>
@@ -878,6 +889,7 @@
   document.querySelectorAll('a[data-svc]').forEach(function(a){a.addEventListener('click',function(){
     for(var i=0;i<svc.options.length;i++){if(svc.options[i].text===a.dataset.svc){svc.selectedIndex=i;}}
   });});
+  if(/[?&]svc=hojin/.test(location.search)){for(var j=0;j<svc.options.length;j++){if(svc.options[j].text==='法人向け（HP制作・AI導入支援）'){svc.selectedIndex=j;}}}
   document.getElementById('apply-form').addEventListener('submit',function(e){
     e.preventDefault();
     var v=function(id){return document.getElementById(id).value.trim();};
