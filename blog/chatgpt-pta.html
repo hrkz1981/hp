@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPTでPTAのお知らせを作る方法｜そのまま使える指示文と例文｜夢進堂</title>
+<meta name="description" content="PTA学級懇談会を例に、保護者が次に何をすればよいか分かるお知らせの作り方を紹介します。ChatGPTに渡す指示文、短い案内文の見本、配布前の確認項目をまとめました。">
+<link rel="canonical" href="https://mushindou.com/blog/chatgpt-pta.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ChatGPTでPTAのお知らせを作る方法｜そのまま使える指示文と例文">
+<meta property="og:description" content="学級懇談会の案内を例に、ChatGPTに渡す指示文と、保護者が迷わない書き方を紹介します。">
+<meta property="og:image" content="https://mushindou.com/assets/svc-course.jpg">
+<meta property="og:url" content="https://mushindou.com/blog/chatgpt-pta.html">
+<meta property="og:site_name" content="夢進堂">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "mainEntityOfPage":"https://mushindou.com/blog/chatgpt-pta.html",
+  "headline":"ChatGPTでPTAのお知らせを作る方法｜そのまま使える指示文と例文",
+  "description":"PTA学級懇談会を例に、ChatGPTに渡す指示文、案内文の見本、配布前の確認項目を紹介します。",
+  "inLanguage":"ja",
+  "image":"https://mushindou.com/assets/svc-course.jpg",
+  "author":{"@type":"Organization","@id":"https://mushindou.com/#org","name":"夢進堂","url":"https://mushindou.com/"},
+  "publisher":{"@type":"Organization","@id":"https://mushindou.com/#org","name":"夢進堂","url":"https://mushindou.com/"}
+}
+</script>
+<style>
+:root{--ink:#20302e;--green:#0a4753;--soft:#f1eada;--accent:#ae451e;--teal:#0e5e6f;--paper:#fffdf9}
+*{box-sizing:border-box}
+body{margin:0;background:#fbf7ef;color:var(--ink);font:16px/1.95 system-ui,"Hiragino Sans",sans-serif}
+nav,article,footer{width:min(calc(100% - 40px),760px);margin:auto}
+a{color:var(--teal);text-underline-offset:4px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-size:14px}
+.brand{display:flex;gap:9px;align-items:center;color:var(--green);font:bold 20px serif;text-decoration:none}
+.brand span{padding:6px 8px;background:var(--teal);color:white;border-radius:9px;font-size:16px}
+header{padding:28px 0 10px}
+h1,h2{color:var(--green);font-family:"Hiragino Mincho ProN",serif;line-height:1.5;text-wrap:balance}
+h1{font-size:clamp(26px,5.4vw,40px);margin:14px 0}
+h1 span{display:block;font-size:.64em;color:var(--accent);margin-top:8px}
+.byline{color:#526460;font-size:14px}
+header img{display:block;width:100%;height:clamp(144px,36vw,245px);object-fit:cover;border-radius:12px;margin-top:22px}
+h2{margin:42px 0 12px;font-size:clamp(21px,4.2vw,27px);padding-left:14px;border-left:4px solid var(--accent)}
+p{margin:12px 0}
+.intro{font-size:1.07em}
+strong{color:var(--green)}
+.memo,.example{padding:18px 24px;background:var(--paper);border:1px solid #ded6c6;border-radius:12px}
+.memo p,.example p{margin:6px 0}
+#prompt{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;line-height:1.8}
+button,.cta a{border:0;background:var(--teal);color:white;text-decoration:none;border-radius:8px;font:inherit;font-weight:bold;cursor:pointer;padding:10px 18px;margin-top:16px}
+button:hover,.cta a:hover{background:var(--green)}
+#result{font-size:14px;margin-left:10px}
+.check{background:var(--soft);padding:16px 22px;border-radius:12px;font-size:15px}
+ul{padding-left:1.4em}
+li{margin:6px 0}
+li::marker{color:var(--accent)}
+.cta{margin:42px 0 28px;border-top:1px solid #d3c8b3;padding:24px 0}
+.cta h2{margin:0;border:0;padding:0}
+.cta div{display:flex;gap:10px;flex-wrap:wrap}
+.cta a{display:block;text-align:center;margin-top:0}
+.cta a:first-child{background:var(--accent)}
+footer{border-top:1px solid #d3c8b3;padding:24px 0 44px;font-size:14px}
+@media(max-width:540px){
+  header{padding:10px 0}
+  .memo,.example,.check{padding:14px}
+  .cta a{width:100%;font-size:15px}
+  #result{display:block;margin:4px 0}
+}
+</style>
+</head>
+<body>
+<nav aria-label="サイト内の移動">
+  <a class="brand" href="../index.html"><span>夢</span>夢進堂</a>
+  <a href="../index.html#training">学校・PTA研修へ →</a>
+</nav>
+<main>
+<article>
+<header>
+  <h1>ChatGPTでPTAのお知らせを作る方法<span>そのまま使える指示文と例文</span></h1>
+  <div class="byline">夢進堂 ｜ <a href="../index.html#profile">講師紹介　キャッツ（教員歴20年）</a></div>
+  <img src="../assets/svc-course.jpg" alt="教室に並ぶ机と黒板のイラスト">
+</header>
+<p class="intro">最初に、<strong>保護者にしてほしいことを一つ</strong>決めます。今回は「授業参観のあとも教室に残ってもらうこと」。これを先に書くと、読む人が次に何をすればよいか迷いません。</p>
+<p><a href="#instruction">指示文をコピーする ↓</a>　<a href="#example">例文を見る ↓</a></p>
+
+<h2>1. お知らせに必要な情報をメモする</h2>
+<p>ここでは、架空のPTA学級懇談会を例にします。実際に使うときは学校のルールに従い、児童や保護者の氏名、連絡先などの個人情報は入力しないでください。</p>
+<p class="check"><strong>メモの例</strong><br>PTA学級懇談会／6月12日、授業参観のあと／各教室／20分ほど／持ち物なし</p>
+
+<h2 id="instruction">2. ChatGPTに指示文を渡す</h2>
+<p>次の指示文をコピーし、下の「お願いしたい行動」と「メモ」をご自身の内容に差し替えてから、ChatGPTに送ります。</p>
+<div class="memo">
+<p id="prompt" tabindex="0">次のメモから、保護者向けの短いお知らせを作ってください。件名を付け、最初に保護者にお願いしたい行動を書き、そのあとに日時・場所・持ち物を並べてください。メモにない曜日や開始時刻は補わず、確認が必要なことを本文の下に分けてください。
+
+【お願いしたい行動】
+参加する方は授業参観後、そのまま教室に残る。
+
+【メモ】
+PTA学級懇談会／6月12日、授業参観のあと／各教室／20分ほど／持ち物なし</p>
+<button id="copy" type="button" hidden>指示文をコピー</button><span id="result" role="status"></span>
+</div>
+
+<h2 id="example">3. 例文を読んで、行動が伝わるか確かめる</h2>
+<p>案内文の見本です。件名だけでも、いつ、何の集まりがあるかが分かります。</p>
+<div class="example">
+  <strong>件名</strong>
+  <p>6月12日 授業参観後のPTA学級懇談会のお知らせ</p>
+  <strong>本文</strong>
+  <p>学級懇談会に参加される方は、授業参観が終わりましたら、そのまま教室にお残りください。</p>
+  <p>日時　6月12日 授業参観後（約20分）<br>場所　各教室<br>持ち物　なし</p>
+</div>
+<p class="check"><strong>作成者用の確認欄（配布しません）</strong><br>開始時刻の指定はありますか。曜日を入れる場合は、学校の予定表と照らし合わせてください。</p>
+<p>「ご協力をお願いします」だけでは、教室に残るのか、別室に移動するのかが分かりません。「そのまま教室にお残りください」なら、保護者はその場でどうすればよいか判断できます。</p>
+
+<h2>配布前のチェック</h2>
+<ul>
+  <li>日付と開始のタイミングは、学校の予定表と合っていますか。</li>
+  <li>対象となる学年や学級の保護者に届く内容ですか。</li>
+  <li>集合場所と持ち物は、担当者の案内と合っていますか。</li>
+  <li>作成者用の確認欄を外し、件名と本文だけにしましたか。</li>
+</ul>
+<aside class="cta">
+  <h2>自分のお知らせでも試したい方へ</h2>
+  <p>一緒に文章を整えたい方は個別相談へ。先生やPTA役員のみなさんで練習したい場合は、研修の内容をご相談ください。</p>
+  <div>
+    <a href="../index.html?svc=ai#contact">AI個別相談を申し込む（初回15分無料）</a>
+    <a href="../index.html?svc=training#contact">学校・PTA研修を相談する</a>
+  </div>
+</aside>
+</article>
+</main>
+<footer><a href="../index.html">夢進堂トップ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+<script>
+const copy = document.getElementById('copy');
+copy.hidden = false;
+copy.addEventListener('click', async () => {
+  const text = document.getElementById('prompt');
+  const result = document.getElementById('result');
+  try {
+    await navigator.clipboard.writeText(text.textContent);
+    result.textContent = '指示文をコピーしました。';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(text);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    result.textContent = '選択した指示文を手動でコピーしてください。';
+  }
+});
+</script>
+</body>
+</html>
