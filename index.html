@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB%3C/text%3E%3C/svg%3E" />
 <meta property="og:title" content="名古屋・オンラインの初心者向けAI講座とChatGPT個別相談｜夢進堂" />
 <meta property="og:description" content="教員歴20年のキャッツが教える少人数のオンラインAI講座。ご自身の仕事でChatGPTを試したい方には、名古屋近郊・全国オンラインのAI個別サポート（60分6,600円）もあります。初回相談は個人15分、法人30分無料です。" />
-<meta property="og:image" content="https://mushindou.com/assets/cats-portrait-premium.jpg" />
+<meta property="og:image" content="https://mushindou.com/assets/hp26-hero.jpg" />
 <meta property="og:url" content="https://mushindou.com/" />
 <meta property="og:site_name" content="夢進堂" />
 <meta property="og:locale" content="ja_JP" />
@@ -398,9 +398,10 @@
 
   /* doors (3 entrances) */
   .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .door{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);padding:26px 22px;border-top:6px solid var(--green);box-shadow:0 4px 18px rgba(0,0,0,.06);text-decoration:none;color:var(--ink)}
+  .door{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);padding:26px 22px;border-top:6px solid var(--green);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.06);text-decoration:none;color:var(--ink)}
   .door:nth-child(2){border-top-color:var(--terracotta)}
   .door:nth-child(3){border-top-color:var(--green-dark)}
+  .door img{height:auto;max-width:none;width:calc(100% + 44px);margin:-26px -22px 16px;border-radius:12px 12px 0 0;aspect-ratio:16/10;object-fit:cover}
   .door .who{font-size:13px;font-weight:700;color:var(--muted)}
   .door h3{margin:6px 0 10px;font-size:20px}
   .door ul{margin:0 0 16px;padding-left:1.2em;font-size:14.5px;color:var(--muted)}
@@ -527,7 +528,7 @@
           <div class="trust"><span>教員20年</span><span>AIオフ会 300回以上</span><span>のべ1,100人以上が参加</span></div>
         </div>
         <div class="hero-art">
-          <img src="assets/cats-portrait-premium.jpg" width="900" height="900" fetchpriority="high" alt="教室でパソコンを開く講師キャッツのイラスト">
+          <img src="assets/hp26-hero.jpg" width="1200" height="1200" fetchpriority="high" alt="キャッツが、となりの方と一緒にノートパソコンを見ながら教えているイラスト">
         </div>
       </div>
     </section>
@@ -558,18 +559,21 @@
         </div>
         <div class="doors">
           <a class="door" href="#ai">
+            <img src="assets/hp26-door-ai.jpg" alt="ノートパソコンでAIに文章を書いてもらい喜ぶ人のイラスト" loading="lazy">
             <span class="who">個人・先生の方</span>
             <h3>自分の仕事で<br>AIを使いたい</h3>
             <ul><li>マンツーマンで練習（60分 6,600円）</li><li>学校・PTAの研修</li><li>少人数のオンライン講座</li></ul>
             <span class="go">くわしく見る ↓</span>
           </a>
           <a class="door" href="#shop">
+            <img src="assets/hp26-door-shop.jpg" alt="お店のカウンターに置かれた申込画面のスマホのイラスト" loading="lazy">
             <span class="who">お店・教室の方</span>
             <h3>申し込みの窓口を<br>ととのえたい</h3>
             <ul><li>ホームページ制作（88,000円〜）</li><li>公式LINEの設定</li><li>今のHPの安全チェック・引っ越し</li></ul>
             <span class="go">くわしく見る ↓</span>
           </a>
           <a class="door" href="hojin.html">
+            <img src="assets/hp26-door-hojin.jpg" alt="会議室でキャッツが社員にAIの使い方を説明しているイラスト" loading="lazy">
             <span class="who">会社の方</span>
             <h3>会社でAIを<br>使えるようにしたい</h3>
             <ul><li>社内のAI研修（2時間）</li><li>会社のホームページ・公式LINE</li><li>月ごとの伴走</li></ul>
@@ -630,12 +634,14 @@
         <div class="cards">
           <div class="card main" id="hp">
             <span class="badge">モニター 先着3名</span>
+            <img src="assets/hp26-svc-hp.jpg" alt="作りかけのホームページとカード決済画面のスマホのイラスト" loading="lazy">
             <h3>HP制作パッケージ</h3>
             <div class="price">88,000円<small>税込</small></div>
             <p><b>モニター価格 44,800円（先着3名）</b>。ホームページ＋カード決済・銀行振込の申込ページ＋特定商取引法の表記をセットで作ります。予約機能は追加オプション。公開後の保守は月5,500円、文章や写真の差し替え込みは月11,000円です。</p>
             <div class="actions"><a class="btn btn-primary btn-sm" href="#contact" data-svc="hp">HP制作を相談する</a></div>
           </div>
           <div class="card" id="line">
+            <img src="assets/hp26-svc-line.jpg" alt="公式LINEのトーク画面と6分割メニューのイラスト" loading="lazy">
             <h3>公式LINEの設定</h3>
             <div class="price">33,000円<small>はじめてセット・税込</small></div>
             <p>開設を一緒に、プロフィール、あいさつメッセージ、よくある質問の自動返信、リッチメニュー6分割まで。メニューだけなら16,500円（税込）。LINEの月額料金は実費で、ログイン情報はお預かりしません。</p>
